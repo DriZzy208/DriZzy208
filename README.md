@@ -12,17 +12,12 @@
 
 <b>noril@montreal</b> ~ % ls ~/projects
 
-aquacue/            class planner for aquafitness instructors      swift
-
-<a href="https://apps.apple.com/us/app/football-2026-live-scores/id6758352752">football-2026/</a>      live scores app, on the App Store              expo + supabase
-
-<a href="https://drizzy208.itch.io/the-last-watch">the-last-watch/</a>     adventure game rendered in ASCII               three.js
-
-<a href="https://apps.apple.com/ca/app/margin-pdf/id6830225726">margin/</a>             my own iPad PDF notes app                      swift
-
-<a href="https://github.com/DriZzy208/pi-retro-console">pi-retro-console/</a>   Wii-style launcher for a Pi on a CRT TV        rust + sdl2
-
-<a href="https://github.com/DriZzy208/amc-2026">infoimmo/</a>           flood risk for any Montréal address, 24 h      expo
+aquacue/            class planner for aquafitness instructors   swift
+football-2026/      live scores app                             expo + supabase   <a href="https://apps.apple.com/us/app/football-2026-live-scores/id6758352752">app store</a>
+the-last-watch/     adventure game rendered in ASCII            three.js          <a href="https://drizzy208.itch.io/the-last-watch">itch.io</a>
+margin/             my own iPad PDF notes app                   swift             <a href="https://apps.apple.com/ca/app/margin-pdf/id6830225726">app store</a>
+pi-retro-console/   Wii-style launcher for a Pi on a CRT TV     rust + sdl2       <a href="https://github.com/DriZzy208/pi-retro-console">github</a>
+infoimmo/           flood risk for any Montréal address, 24 h   expo              <a href="https://github.com/DriZzy208/amc-2026">github</a>
 
 
 <b>noril@montreal</b> ~ % cat contact
